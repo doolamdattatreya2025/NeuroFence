@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NeuroFence: never commit model files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+models/
